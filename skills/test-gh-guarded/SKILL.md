@@ -8,3 +8,5 @@ description: Use when writing a changelog entry in the test team.
 This is version 1 of the guarded skill.
 
 A changelog entry is one sentence.
+
+A changelog entry starts with a verb.
